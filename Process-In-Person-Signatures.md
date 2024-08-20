@@ -1,0 +1,1 @@
+Support processing a hand written sign-up list to receive related notifications.
